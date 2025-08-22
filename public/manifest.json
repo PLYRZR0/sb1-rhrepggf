@@ -1,0 +1,21 @@
+{
+  "name": "Autobedrijf Brinkers",
+  "short_name": "Brinkers",
+  "description": "Familiebedrijf sinds 1967 in Chaam. Gebruikte auto's, nieuwe auto's op bestelling, onderhoud en reparatie van alle merken.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1C1C1C",
+  "theme_color": "#7A1C1C",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
